@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiếng Trung AnnaNguyen — Thi thử tiếng Trung HSK 1 đến HSK 9</title>
+<meta name="description" content="Tiếng Trung AnnaNguyen — nền tảng thi thử tiếng Trung HSK 1–9 miễn phí: nghe, từ vựng, ngữ pháp, đọc hiểu, dịch và viết. Có giải thích đáp án, chấm điểm và theo dõi tiến độ.">
+<meta name="theme-color" content="#b4232a">
+<meta property="og:site_name" content="Tiếng Trung AnnaNguyen">
+<meta property="og:title" content="Tiếng Trung AnnaNguyen — Thi thử tiếng Trung HSK 1–9">
+<meta property="og:description" content="Luyện thi HSK 1–9 với nhiều dạng bài, chấm điểm tự động và giải thích chi tiết.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b4232a'/%3E%3Ctext x='32' y='46' font-size='38' text-anchor='middle' fill='white' font-family='sans-serif'%3E%E6%B1%89%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+
+<main>
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="container">
+      <span class="badge badge-brand hero-eyebrow">HSK 1 – 9 · 模拟考试 · Miễn phí</span>
+      <h1>Thi thử tiếng Trung,<br><span class="accent">chuẩn từng cấp độ.</span></h1>
+      <p class="hero-sub">
+        <strong>Tiếng Trung AnnaNguyen</strong> — chín cấp độ HSK, mỗi cấp có đủ dạng bài: nghe – từ vựng –
+        ngữ pháp – đọc hiểu – dịch – viết. Chấm điểm tức thì, giải thích đáp án và lưu tiến độ ngay trên máy bạn.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary btn-lg" href="#levels">Chọn cấp độ để thi <span aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost btn-lg" href="#types">Xem các dạng bài</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><b>9</b><span>Cấp độ HSK</span></div>
+        <div class="hero-stat"><b id="stat-questions">—</b><span>Câu hỏi luyện tập</span></div>
+        <div class="hero-stat"><b id="stat-types">8</b><span>Dạng bài tập</span></div>
+        <div class="hero-stat"><b>100%</b><span>Miễn phí, không cần đăng ký</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LEVELS ============ -->
+  <section class="section" id="levels">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Chọn trình độ</div>
+          <h2>Bắt đầu từ cấp độ của bạn</h2>
+          <p>Mỗi cấp độ gồm các bộ đề riêng theo kỹ năng và một đề thi thử tổng hợp có tính giờ.</p>
+        </div>
+        <a class="btn btn-ghost btn-sm" href="#progress">Xem tiến độ</a>
+      </div>
+      <div class="level-grid" id="level-grid"></div>
+    </div>
+  </section>
+
+  <!-- ============ TYPES ============ -->
+  <section class="section" id="types" style="background:var(--surface-2);border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Đa dạng dạng bài</div>
+          <h2>Luyện đủ kỹ năng, không chỉ trắc nghiệm</h2>
+          <p>Mỗi cấp độ chọn lọc dạng bài phù hợp: cấp thấp nặng nghe – pinyin – chữ Hán, cấp cao tăng đọc hiểu, thành ngữ, dịch và viết.</p>
+        </div>
+      </div>
+      <div class="type-grid" id="type-grid"></div>
+    </div>
+  </section>
+
+  <!-- ============ HOW ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Cách hoạt động</div>
+          <h2>Ba bước để biết mình đang ở đâu</h2>
+        </div>
+      </div>
+      <div class="type-grid" style="grid-template-columns:repeat(3,1fr)">
+        <div class="type-card">
+          <div class="type-ico">1</div>
+          <h4>Chọn cấp độ &amp; bộ đề</h4>
+          <p>Luyện từng kỹ năng hoặc làm đề tổng hợp mô phỏng cấu trúc bài thi thật.</p>
+        </div>
+        <div class="type-card">
+          <div class="type-ico">2</div>
+          <h4>Làm bài, nghe audio</h4>
+          <p>Câu nghe được đọc bằng giọng tiếng Trung. Chọn đáp án, điều hướng bằng bàn phím.</p>
+        </div>
+        <div class="type-card">
+          <div class="type-ico">3</div>
+          <h4>Xem điểm &amp; giải thích</h4>
+          <p>Biết ngay đúng/sai từng câu, đọc giải thích, luyện lại đúng những câu sai.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROGRESS ============ -->
+  <section class="section" id="progress" style="background:var(--surface-2);border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Tiến độ của bạn</div>
+          <h2>Lịch sử làm bài</h2>
+          <p>Dữ liệu được lưu trong trình duyệt của bạn (localStorage), không gửi đi đâu cả.</p>
+        </div>
+        <button class="btn btn-ghost btn-sm" id="clear-history">Xóa dữ liệu</button>
+      </div>
+      <div id="history"></div>
+    </div>
+  </section>
+</main>
+
+<footer id="site-footer"></footer>
+
+<script src="assets/js/core.js"></script>
+<script src="assets/data/hsk1.js"></script>
+<script src="assets/data/hsk2.js"></script>
+<script src="assets/data/hsk3.js"></script>
+<script src="assets/data/hsk4.js"></script>
+<script src="assets/data/hsk5.js"></script>
+<script src="assets/data/hsk6.js"></script>
+<script src="assets/data/hsk7.js"></script>
+<script src="assets/data/hsk8.js"></script>
+<script src="assets/data/hsk9.js"></script>
+<script src="assets/js/home.js"></script>
+</body>
+</html>
